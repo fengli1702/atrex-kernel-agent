@@ -1,0 +1,14 @@
+{
+  "artifact": "atrex_all9_traces-20260730-sanitized.tar.xz",
+  "sha256": "3ed7c9812c861c70614c56f35b6588577fd7be98a4277641c5ff28e5a30f7a83",
+  "created_utc": "2026-08-01T05:36:10Z",
+  "sanitization": {
+    "path_redaction": "${REDACTED_PATH}",
+    "secret_redaction": "${REDACTED}",
+    "preserves_token_usage_fields": true,
+    "files": 294,
+    "changed": 168,
+    "bytes_in": 257418192,
+    "bytes_out": 255042238
+  }
+}
