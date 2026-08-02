@@ -1,0 +1,79 @@
+{
+  "schema": "atrex-full-api-interaction-trace-v1-redacted",
+  "workload": {
+    "model": "GPT-5.6-sol",
+    "task": "moe"
+  },
+  "kernel_repo_path": "table2_agentic_generation_3models_code_20260730/moe/05_atrex/gpt-5.6-sol/code/kernel.py",
+  "kernel_sha256": "506fd3868a9515e72a90e1e35d7de45e7f3421174ae3145e7854f12434ee0e62",
+  "final_source_label": "${REDACTED_PATH}/lumen_moe_5shape_max5_docker_20260801_105216/optimization/moe_gpt_5_6_sol_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production",
+  "note": "Five-shape max-iter=5 GPT-5.6-sol ATReX FlyDSL MOE artifact. aggregation_state.bootstrap.status=PENDING because low_routed_m did not produce a full production-compliant improvement; included per reviewer request as the latest generated MOE artifact.",
+  "api_interactions": [
+    {
+      "label": "moe_5shape_max5",
+      "source_label": "${REDACTED_PATH}/cli_homes/moe_gpt_5_6_sol_max5_5shape/.codex/sessions/2026/08/01",
+      "files": [
+        "README.md",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T10-52-19-019fbcf4-0ec5-7b82-b0ab-fee26361055e.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T10-53-15-019fbcf4-ece0-7a90-85a6-bae99943d147.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T11-37-26-019fbd1d-5eb8-76e0-96bb-e61eef8098ed.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T11-38-28-019fbd1e-4fb4-72d3-995a-d7b82f1f1809.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T11-38-28-019fbd1e-4fb6-7b70-ae18-b2ae2f65efdf.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T11-38-56-019fbd1e-be4d-7403-bf64-2338ab98e094.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T11-39-17-019fbd1f-0f69-7012-aa3b-2a7b308d911a.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-00-47-019fbd32-c07d-7ad3-8bb9-e10ae4e33705.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-00-47-019fbd32-c081-7d13-8cb9-189694c9f987.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-03-20-019fbd35-137e-7921-8431-27229571d006.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-06-10-019fbd37-ae8b-7a62-b6cc-3de3ff1079b5.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-09-58-019fbd3b-2618-7981-b1e2-c7b10477b982.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-13-55-019fbd3e-c49d-7791-9e2a-301265519ce5.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-18-30-019fbd42-f84a-7b83-b578-f54c73abe6c6.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-20-12-019fbd44-84c9-7e11-bc53-433b20cb80b4.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-23-38-019fbd47-a998-7c71-9c33-19d79ab25ed2.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-27-01-019fbd4a-c32a-74b2-892a-b8838891c231.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-30-25-019fbd4d-df72-7420-ad5e-9a0861661fa9.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-33-12-019fbd50-6d7d-7f70-95f1-5594ec9d6208.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-45-18-019fbd5b-7fc5-7511-b53c-43fe48b0c514.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T12-51-25-019fbd61-1aae-79e0-b9f1-2d3a122a633f.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T13-30-55-019fbd85-4555-74e3-8b4c-f44d69a08983.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T13-35-42-019fbd89-a619-7d80-afc6-bc9614988508.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T13-50-46-019fbd97-703c-7f40-9cfc-e8751e23e02c.jsonl",
+        "codex_sessions/2026/08/01/rollout-2026-08-01T14-12-43-019fbdab-876a-7f31-8623-2cb4ab621e77.jsonl",
+        "logs/gateway.log",
+        "logs/optimizer.log",
+        "resume_manifest.json",
+        "run_manifest.json"
+      ],
+      "file_counts": {
+        "codex_session.jsonl": 25,
+        "log": 2,
+        "manifest.json": 2,
+        "README.md": 1
+      },
+      "bytes_redacted": 20966592
+    }
+  ],
+  "final_run_logs": [
+    "logs/optimizer.log",
+    "logs/gateway.log"
+  ],
+  "aggregation_state": {
+    "schema_version": 1,
+    "buckets": {},
+    "pending_improvements": {
+      "throughput_routed_m": {
+        "bucket_version": "v5",
+        "bucket_latency_us": 7785.085786293597,
+        "bucket_head": "89cee678a0b41cdc21d908e198d4f714830fa716",
+        "bucket_kernel_blob": "9431b9d0ec4d616da78d40ada448d5a9e8b7eced",
+        "updated_at": "2026-08-01T14:47:03.584765+00:00"
+      }
+    },
+    "bootstrap": {
+      "status": "PENDING",
+      "minimum_iterations": 10,
+      "reason": "waiting for ten rounds and one improvement from every bucket",
+      "updated_at": "2026-08-01T14:47:03.584794+00:00"
+    }
+  }
+}

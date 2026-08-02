@@ -1,0 +1,226 @@
+{
+  "artifact": "atrex_gpt56sol_moe_20260801",
+  "created_utc": "2026-08-02T04:44:07Z",
+  "source": {
+    "code_pr24_package": "/data01/home/daifeng/pr_table2_code_visible_20260731/data/code/table2_agentic_generation_3models_code-07-30-2026.tar.xz",
+    "trace_pr25_package": "/data01/home/daifeng/pr_table2_traces_visible_20260731/data/traces/atrex_runnable_kernels-20260730.tar.xz"
+  },
+  "task": "moe",
+  "baseline": "05_atrex",
+  "model": "gpt-5.6-sol",
+  "code_entrypoint": "code/kernel.py::Model",
+  "trace_entrypoint": "trace/trace.json",
+  "codex_session_jsonl_count": 25,
+  "turns": {
+    "schema_version": 1,
+    "buckets": {},
+    "pending_improvements": {
+      "throughput_routed_m": {
+        "bucket_version": "v5",
+        "bucket_latency_us": 7785.085786293597,
+        "bucket_head": "89cee678a0b41cdc21d908e198d4f714830fa716",
+        "bucket_kernel_blob": "9431b9d0ec4d616da78d40ada448d5a9e8b7eced",
+        "updated_at": "2026-08-01T14:47:03.584765+00:00"
+      }
+    },
+    "bootstrap": {
+      "status": "PENDING",
+      "minimum_iterations": 10,
+      "reason": "waiting for ten rounds and one improvement from every bucket",
+      "updated_at": "2026-08-01T14:47:03.584794+00:00"
+    }
+  },
+  "note": "Generated ATReX FlyDSL MOE artifact from five-shape max-iter=5 run; packaged per reviewer request. aggregation_state.bootstrap.status remained PENDING because low_routed_m did not produce a full production-compliant improvement.",
+  "files": [
+    {
+      "path": "code/flydsl_v0/__init__.py",
+      "bytes": 68,
+      "sha256": "e8a876a8ff75c9ab1191958cf03998ddefcae7e61755b7b73569c9806a03ca10"
+    },
+    {
+      "path": "code/flydsl_v0/fused_moe_bf16.py",
+      "bytes": 35170,
+      "sha256": "3c94ed6f5c3dc11e69a25d63fbc5b48e7175affc47b273645724644f872ce698"
+    },
+    {
+      "path": "code/kernel.py",
+      "bytes": 23780,
+      "sha256": "506fd3868a9515e72a90e1e35d7de45e7f3421174ae3145e7854f12434ee0e62"
+    },
+    {
+      "path": "code_package/code/flydsl_v0/__init__.py",
+      "bytes": 68,
+      "sha256": "e8a876a8ff75c9ab1191958cf03998ddefcae7e61755b7b73569c9806a03ca10"
+    },
+    {
+      "path": "code_package/code/flydsl_v0/fused_moe_bf16.py",
+      "bytes": 35170,
+      "sha256": "3c94ed6f5c3dc11e69a25d63fbc5b48e7175affc47b273645724644f872ce698"
+    },
+    {
+      "path": "code_package/code/kernel.py",
+      "bytes": 23780,
+      "sha256": "506fd3868a9515e72a90e1e35d7de45e7f3421174ae3145e7854f12434ee0e62"
+    },
+    {
+      "path": "code_package/manifest.json",
+      "bytes": 2411,
+      "sha256": "25c2cd88e762a88b1f2be82a3f3b829217d25f1428050b70bb5903290c7edad5"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/README.md",
+      "bytes": 372,
+      "sha256": "80c69e9fed9d8839f48b9f6ee30c089bed209af6a1aca6ad559554cacdf005bd"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T10-52-19-019fbcf4-0ec5-7b82-b0ab-fee26361055e.jsonl",
+      "bytes": 2165868,
+      "sha256": "2b9aea2649bff1d64297de2045a760ab68a256a629588a3e736848ae7511604d"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T10-53-15-019fbcf4-ece0-7a90-85a6-bae99943d147.jsonl",
+      "bytes": 2093691,
+      "sha256": "7b0248951466c58b5d7a22332cc3cbc16bd605cdb6f18c40e7d9a23ea03977ce"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T11-37-26-019fbd1d-5eb8-76e0-96bb-e61eef8098ed.jsonl",
+      "bytes": 101618,
+      "sha256": "1620d9f1eaac8f2dc521978481ffa038e0020ad1140af556df77f9d9396ccb91"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T11-38-28-019fbd1e-4fb4-72d3-995a-d7b82f1f1809.jsonl",
+      "bytes": 455834,
+      "sha256": "c3bf902c6692aab63cd78563f29091c81b5eee7476c0ccb2bb71fc988d38f700"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T11-38-28-019fbd1e-4fb6-7b70-ae18-b2ae2f65efdf.jsonl",
+      "bytes": 385396,
+      "sha256": "b0adea5bb8d8e283d644d169c24a0fbaf275aeba15ca8eb69d6d1b69b6d7088b"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T11-38-56-019fbd1e-be4d-7403-bf64-2338ab98e094.jsonl",
+      "bytes": 577477,
+      "sha256": "079ce11a4c92c75f54208862a3293882c1831f92e2de39e1a46b03320c244299"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T11-39-17-019fbd1f-0f69-7012-aa3b-2a7b308d911a.jsonl",
+      "bytes": 591592,
+      "sha256": "520ce5019e545e3deed08b01f35dbf9a255080701a44ad094827b6257d78a25f"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-00-47-019fbd32-c07d-7ad3-8bb9-e10ae4e33705.jsonl",
+      "bytes": 719298,
+      "sha256": "ecdca3b920b56f06168ad668894a67d88cbd4a419e1f53c6b393dd201b776d89"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-00-47-019fbd32-c081-7d13-8cb9-189694c9f987.jsonl",
+      "bytes": 608839,
+      "sha256": "c9a2fbf717f394d618d03c43492d7297512e31e0c40c2ced1bee672ef5d057d4"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-03-20-019fbd35-137e-7921-8431-27229571d006.jsonl",
+      "bytes": 403083,
+      "sha256": "f18fef599e86adc9978d57528f834887e142aa80a876c4f3b6e0d44ad0004af8"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-06-10-019fbd37-ae8b-7a62-b6cc-3de3ff1079b5.jsonl",
+      "bytes": 582882,
+      "sha256": "496d6aea2e3e1882042cb913c2ab1296c42f11242a4ac8e05ad7abdf16c40433"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-09-58-019fbd3b-2618-7981-b1e2-c7b10477b982.jsonl",
+      "bytes": 640282,
+      "sha256": "ce812f852547fcebf48123f60f5a8c3f644b8fa93d8742501652e47067d5ffc5"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-13-55-019fbd3e-c49d-7791-9e2a-301265519ce5.jsonl",
+      "bytes": 530739,
+      "sha256": "043c5cd1ed528b966a42ed49ae83d2132a2f9c3aec7d654662f8de616f1dada9"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-18-30-019fbd42-f84a-7b83-b578-f54c73abe6c6.jsonl",
+      "bytes": 2020939,
+      "sha256": "6100188d3093da9f697a56f9064c036d34279b0e87cf6da06ffb4a173f0eb5c3"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-20-12-019fbd44-84c9-7e11-bc53-433b20cb80b4.jsonl",
+      "bytes": 369324,
+      "sha256": "732193be2309e2d3a794b11bba3e70d2af745596afc05c19c59efea65bb8937b"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-23-38-019fbd47-a998-7c71-9c33-19d79ab25ed2.jsonl",
+      "bytes": 372811,
+      "sha256": "0792deb7a54f8b67728d6161639eabf056cb0757e949735b0338a128b7ba169d"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-27-01-019fbd4a-c32a-74b2-892a-b8838891c231.jsonl",
+      "bytes": 341002,
+      "sha256": "8f6bc08235bf6f7bf24f3eb53fd20716e11d766fce2af18915dd3e9e2abc8fc0"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-30-25-019fbd4d-df72-7420-ad5e-9a0861661fa9.jsonl",
+      "bytes": 346602,
+      "sha256": "cb8bc5ffda82d60655e501352d29a85ed1209126457800f73941c5ca9e5826a6"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-33-12-019fbd50-6d7d-7f70-95f1-5594ec9d6208.jsonl",
+      "bytes": 283113,
+      "sha256": "f6741b7cb080b2964c1448505ff13a64a830d4c39d40160edcd95c5e852d7fed"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-45-18-019fbd5b-7fc5-7511-b53c-43fe48b0c514.jsonl",
+      "bytes": 2186925,
+      "sha256": "242c925a84d1eb120d2083850b9986cd038597bac6efd3991f9587d3d6b734ed"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T12-51-25-019fbd61-1aae-79e0-b9f1-2d3a122a633f.jsonl",
+      "bytes": 732449,
+      "sha256": "4d001018a0104136a4ea668398e9b4e8fb6492e161565abb67a008c0ffb677ff"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T13-30-55-019fbd85-4555-74e3-8b4c-f44d69a08983.jsonl",
+      "bytes": 658720,
+      "sha256": "ef3ac3630fd03e7ea2fe31022193167fa4977379377cddf5fd5109083ed107a5"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T13-35-42-019fbd89-a619-7d80-afc6-bc9614988508.jsonl",
+      "bytes": 942512,
+      "sha256": "15708255f3355242ebcc539fc93f66cd1ba47d0c0f6f3028d0ab1c6670cff551"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T13-50-46-019fbd97-703c-7f40-9cfc-e8751e23e02c.jsonl",
+      "bytes": 1399839,
+      "sha256": "a80dce0caef58ad07c8e374d496e92c1920ac60c491dd153ad9f32d35663135c"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/codex_sessions/2026/08/01/rollout-2026-08-01T14-12-43-019fbdab-876a-7f31-8623-2cb4ab621e77.jsonl",
+      "bytes": 1399885,
+      "sha256": "d34706aa4e184884c61e78311c67eebacba87faceaf6671a7143a9146821604e"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/logs/gateway.log",
+      "bytes": 30799,
+      "sha256": "35e1c300263999495ad0bc32543f6c170a709e9f803e9bcd9419212f0bc93b4a"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/logs/optimizer.log",
+      "bytes": 20288,
+      "sha256": "200695e656b52deb6a147e85d250e3c66e98cf3a8ea75361b0c5e3e4e283d4a6"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/resume_manifest.json",
+      "bytes": 500,
+      "sha256": "012b4a0861a6207728863f0afc78362d26675ed2c63d081bed1e5b48b598f08a"
+    },
+    {
+      "path": "trace/api_interactions/moe_5shape_max5/run_manifest.json",
+      "bytes": 3913,
+      "sha256": "fa9283dbe7a1462b891c21e235bcc60d96e1c6f5ad5a4b0c8457dc0d734e6107"
+    },
+    {
+      "path": "trace/trace.json",
+      "bytes": 4708,
+      "sha256": "d56096fb432565d20699d8682589c880feb8a879f0fb8bea731d18128598ad40"
+    }
+  ]
+}

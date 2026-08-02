@@ -1,0 +1,116 @@
+{
+  "run_root": "${REDACTED_PATH}",
+  "container": "atrex-kernel-agent-gcz",
+  "repo": "/workspace/atrex-kernel-agent-fork-codex",
+  "bench": "/workspace/atrex-bench",
+  "op": "lumen_moe",
+  "framework": "FlyDSL",
+  "platform": "MI300X",
+  "arch": "gfx942",
+  "max_iters": 5,
+  "max_workload_buckets": 5,
+  "shape_tokens": [
+    1024,
+    2048,
+    4096,
+    8192,
+    16384
+  ],
+  "jobs": [
+    {
+      "name": "moe_gpt_5_6_sol_max5_5shape",
+      "agent_cli": "codex",
+      "model": "gpt-5.6-sol",
+      "gpu": 4,
+      "port": 8144,
+      "optimizer_pid": 3076396,
+      "gateway_pid": 3076393,
+      "latest_version": 0,
+      "trace_counts": {
+        "atrex_agent_traces": 0,
+        "atrex_session_json": 0,
+        "codex_session_files": 25,
+        "claude_session_files": 0,
+        "gateway_logs": 1
+      },
+      "workspace": "${REDACTED_PATH}/optimization/moe_gpt_5_6_sol_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production",
+      "optimizer_log": "${REDACTED_PATH}/logs/moe_gpt_5_6_sol_max5_5shape.optimizer.log",
+      "gateway_log": "${REDACTED_PATH}/logs/moe_gpt_5_6_sol_max5_5shape.gateway.log",
+      "cli_home": "${REDACTED_PATH}/cli_homes/moe_gpt_5_6_sol_max5_5shape"
+    },
+    {
+      "name": "moe_deepseek_v4_pro_max5_5shape",
+      "agent_cli": "claude",
+      "model": "deepseek-v4-pro[1m]",
+      "gpu": 5,
+      "port": 8145,
+      "optimizer_pid": 3077101,
+      "gateway_pid": 3077062,
+      "latest_version": 0,
+      "trace_counts": {
+        "atrex_agent_traces": 0,
+        "atrex_session_json": 0,
+        "codex_session_files": 6,
+        "claude_session_files": 27,
+        "gateway_logs": 1
+      },
+      "workspace": "${REDACTED_PATH}/optimization/moe_deepseek_v4_pro_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production",
+      "optimizer_log": "${REDACTED_PATH}/logs/moe_deepseek_v4_pro_max5_5shape.optimizer.log",
+      "gateway_log": "${REDACTED_PATH}/logs/moe_deepseek_v4_pro_max5_5shape.gateway.log",
+      "cli_home": "${REDACTED_PATH}/cli_homes/moe_deepseek_v4_pro_max5_5shape"
+    },
+    {
+      "name": "moe_deepseek_v4_flash_max5_5shape",
+      "agent_cli": "claude",
+      "model": "deepseek-v4-flash",
+      "gpu": 7,
+      "port": 8147,
+      "optimizer_pid": 3077269,
+      "gateway_pid": 3077266,
+      "latest_version": 0,
+      "trace_counts": {
+        "atrex_agent_traces": 0,
+        "atrex_session_json": 0,
+        "codex_session_files": 1,
+        "claude_session_files": 24,
+        "gateway_logs": 1
+      },
+      "workspace": "${REDACTED_PATH}/optimization/moe_deepseek_v4_flash_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production",
+      "optimizer_log": "${REDACTED_PATH}/logs/moe_deepseek_v4_flash_max5_5shape.optimizer.log",
+      "gateway_log": "${REDACTED_PATH}/logs/moe_deepseek_v4_flash_max5_5shape.gateway.log",
+      "cli_home": "${REDACTED_PATH}/cli_homes/moe_deepseek_v4_flash_max5_5shape"
+    }
+  ],
+  "completed": [
+    {
+      "name": "moe_gpt_5_6_sol_max5_5shape",
+      "agent_cli": "codex",
+      "model": "gpt-5.6-sol",
+      "returncode": -15,
+      "latest_version": 0,
+      "trace_counts": {
+        "atrex_agent_traces": 0,
+        "atrex_session_json": 0,
+        "codex_session_files": 7,
+        "claude_session_files": 0,
+        "gateway_logs": 1
+      },
+      "workspace": "${REDACTED_PATH}/optimization/moe_gpt_5_6_sol_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production"
+    },
+    {
+      "name": "moe_deepseek_v4_pro_max5_5shape",
+      "agent_cli": "claude",
+      "model": "deepseek-v4-pro[1m]",
+      "returncode": 1,
+      "latest_version": 0,
+      "trace_counts": {
+        "atrex_agent_traces": 0,
+        "atrex_session_json": 0,
+        "codex_session_files": 6,
+        "claude_session_files": 27,
+        "gateway_logs": 1
+      },
+      "workspace": "${REDACTED_PATH}/optimization/moe_deepseek_v4_pro_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production"
+    }
+  ]
+}

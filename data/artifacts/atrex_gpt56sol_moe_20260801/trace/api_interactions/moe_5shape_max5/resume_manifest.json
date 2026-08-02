@@ -1,0 +1,13 @@
+{
+  "resume_stamp": "20260801_120046",
+  "run_root": "${REDACTED_PATH}",
+  "job": "moe_gpt_5_6_sol_max5_5shape",
+  "model": "gpt-5.6-sol",
+  "gpu": 4,
+  "port": 8144,
+  "gateway_pid": 3197032,
+  "optimizer_pid": 3197035,
+  "workspace": "${REDACTED_PATH}/optimization/moe_gpt_5_6_sol_max5_5shape/kernel_opt_lumen_moe_flydsl_mi300x_production",
+  "cli_home": "${REDACTED_PATH}/cli_homes/moe_gpt_5_6_sol_max5_5shape",
+  "notes": "Continuation only: no trace reset, no workspace reset, no early stop."
+}

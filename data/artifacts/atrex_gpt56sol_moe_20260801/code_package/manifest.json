@@ -1,0 +1,76 @@
+{
+  "task": "moe",
+  "baseline": "05_atrex",
+  "model": "gpt-5.6-sol",
+  "source": "atrex_moe_5shape_max5_20260801",
+  "code": "code/kernel.py",
+  "additional_sources": [
+    "code/flydsl_v0/__init__.py",
+    "code/flydsl_v0/fused_moe_bf16.py"
+  ],
+  "entry_point": "kernel.py::Model",
+  "languages": [
+    "python",
+    "flydsl"
+  ],
+  "note": "Generated ATReX FlyDSL MOE artifact from five-shape max-iter=5 run; packaged per reviewer request. aggregation_state.bootstrap.status remained PENDING because low_routed_m did not produce a full production-compliant improvement.",
+  "aggregation_state": {
+    "schema_version": 1,
+    "buckets": {},
+    "pending_improvements": {
+      "throughput_routed_m": {
+        "bucket_version": "v5",
+        "bucket_latency_us": 7785.085786293597,
+        "bucket_head": "89cee678a0b41cdc21d908e198d4f714830fa716",
+        "bucket_kernel_blob": "9431b9d0ec4d616da78d40ada448d5a9e8b7eced",
+        "updated_at": "2026-08-01T14:47:03.584765+00:00"
+      }
+    },
+    "bootstrap": {
+      "status": "PENDING",
+      "minimum_iterations": 10,
+      "reason": "waiting for ten rounds and one improvement from every bucket",
+      "updated_at": "2026-08-01T14:47:03.584794+00:00"
+    }
+  },
+  "metadata": {
+    "id": "lumen_moe",
+    "status": "lumen_table2",
+    "dtype": "fp8_e4m3",
+    "input_dtypes": {
+      "input_q": "fp8_e4m3",
+      "w1_q": "fp8_e4m3",
+      "w2_q": "fp8_e4m3",
+      "topk_weights": "fp32",
+      "topk_ids": "int32",
+      "input_scale": "fp32",
+      "fc1_scale": "fp32",
+      "fc2_scale": "fp32"
+    },
+    "output_dtypes": {
+      "out": "bf16"
+    },
+    "origin": {
+      "suite": "lumen_table2",
+      "task": "moe"
+    },
+    "phase": "generation",
+    "shapes": {
+      "0": {
+        "description": "Lumen FP8 blockscale fused MoE, tokens=1024 dim=7168 inter_dim=2048 experts=32 topk=4"
+      },
+      "1": {
+        "description": "Lumen FP8 blockscale fused MoE, tokens=2048 dim=7168 inter_dim=2048 experts=32 topk=4"
+      },
+      "2": {
+        "description": "Lumen FP8 blockscale fused MoE, tokens=4096 dim=7168 inter_dim=2048 experts=32 topk=4"
+      },
+      "3": {
+        "description": "Lumen FP8 blockscale fused MoE, tokens=8192 dim=7168 inter_dim=2048 experts=32 topk=4"
+      },
+      "4": {
+        "description": "Lumen FP8 blockscale fused MoE, tokens=16384 dim=7168 inter_dim=2048 experts=32 topk=4"
+      }
+    }
+  }
+}
